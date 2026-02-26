@@ -1,0 +1,100 @@
+<!--
+Project Title: Personal Portfolio Website
+Name: Sneha Gupta
+Date: (26th Feb,2026)
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Personal Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Segoe+UI&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Sneha Gupta</h1>
+        <p>Aspiring Cloud & Software Engineer | B.Tech CSE Student</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I am an aspiring Cloud and Software Engineer with a strong interest in cloud computing and programming.
+         I have hands-on experience with Microsoft Azure, AWS, and Linux,
+         along with a solid foundation in C++ and Java. I’m passionate about exploring emerging technologies and 
+         continuously improving my technical and problem-solving skills.</p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Azure, AWS</li>
+            <li>Linux, C++, Java</li>
+            <li>Git, VS-code</li>
+        </ul>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>Projects</h2>
+        <div>
+            <h3>AI-Based Women Safety Chatbot</h3>
+            <p>An AI-powered chatbot designed to provide real-time assistance, emergency support, and safety
+             guidance for women. It integrates intelligent responses, SOS features, and location-based 
+             support to enhance personal safety and awareness.</p>
+        </div>
+
+        <div>
+            <h3>University Problem Solver</h3>
+            <p>A web-based application that helps students solve academic problems efficiently through 
+            structured guidance and smart solutions. It streamlines problem-solving by providing clear 
+            explanations and an interactive learning interface.</p>
+        </div>
+        <div>
+            <h3>AI-Powered Business Process Automation & Workflow Orchestration</h3>
+            <p>An intelligent workflow automation system that integrates multiple business processes 
+            into a unified platform using n8n, enhanced with AI-based decision-making and smart failure 
+            handling mechanisms. The system ensures scalability, reliability, and seamless orchestration 
+            of complex business operations.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Information</h2>
+        <p>Email: guptasneha3720@gmail.com</p>
+
+        <form onsubmit="submitForm(event)">
+    <input type="text" id="name" placeholder="Enter Name" required><br><br>
+    <input type="email" id="email" placeholder="Enter Email" required><br><br>
+    <textarea id="message" placeholder="Enter Message" required></textarea><br><br>
+    <button type="submit">Submit</button>
+    </form>
+    <p id="formMessage"></p>
+    </section>
+
+    <button onclick="showMessage()">Click Me</button>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Sneha Gupta. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
